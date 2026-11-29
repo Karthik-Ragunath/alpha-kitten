@@ -1,0 +1,16 @@
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{3}{c}{\texttt{league/fixed\_opponent\_fraction}} & First game \\
+\cmidrule(lr){2-4}
+Run & games 0--125k & 562k--688k & 1{,}125k--1{,}250k & below $0.50$ \\
+\midrule
+\texttt{A-plus} (grpo) & 0.941 & 0.657 & \textbf{0.576} & \textbf{never} \\
+\texttt{A-plus} (ppo)  & 0.945 & 0.678 & \textbf{0.600} & \textbf{never} \\
+\texttt{B-grpo} (grpo) & 0.909 & 0.448 & 0.309 & 502{,}299 \\
+\texttt{B-grpo} (ppo)  & 0.875 & 0.423 & 0.303 & 427{,}599 \\
+\texttt{B-ppo} (grpo)  & 0.870 & 0.397 & 0.281 & 375{,}899 \\
+\texttt{B-ppo} (ppo)   & 0.876 & 0.422 & 0.307 & 419{,}899 \\
+\texttt{D} (grpo)      & 0.448 & 0.058 & 0.034 & 38{,}499 \\
+\texttt{D} (ppo)       & 0.412 & 0.049 & 0.029 & 32{,}799 \\
+\bottomrule
+\end{tabular}

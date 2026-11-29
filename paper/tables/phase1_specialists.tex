@@ -1,0 +1,11 @@
+\begin{tabular}{llll r}
+\toprule
+Algorithm & What it optimises & Logged losses & Changes during training & Win\% \\
+\midrule
+PPO   & clipped surrogate + critic & \texttt{policy}, \texttt{value}        & learning rate (fixed schedule) & \textbf{84.1} \\
+GRPO  & group-relative, no critic  & \texttt{policy}, \texttt{kl}           & KL coeff.\ $\beta$ (rule-based) & 82.4 \\
+SAC   & max-entropy $Q$ learning   & \texttt{actor}, \texttt{q1}, \texttt{q2} & temperature $\alpha$ (learned) & 77.8 \\
+DREAM & regret matching (CFR)      & \texttt{adv}, \texttt{strat}           & --                 & 73.6 \\
+DPO   & pairwise preference        & \texttt{dpo}                           & --                 & 63.0 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,25 @@
+environment:
+  num_players: 2
+  max_turns: 500
+  nope_max_depth: 64
+  seed: 42
+
+training:
+  total_episodes: 100000
+  eval_interval: 1000
+  eval_games: 100
+  checkpoint_interval: 5000
+  log_dir: "runs/"
+  log_file_dir: "logs/"
+  checkpoint_dir: "checkpoints/"
+
+agent:
+  type: dream
+  observation_dim: 512
+  num_actions: 186
+  hidden_dim: 256
+  learning_rate: 1.0e-3
+  buffer_capacity: 100000
+  batch_size: 64
+  min_buffer_size: 128
+  device: cuda

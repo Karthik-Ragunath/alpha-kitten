@@ -1,0 +1,11 @@
+\begin{tabular}{lllll}
+\toprule
+Recipe & Teachers (distillation step) & League pool & Distinguishing flag & Stage-2 runs \\
+\midrule
+\texttt{A} & 5 families + rule-based & 30 fixed & (baseline) & GRPO, PPO \\
+\texttt{A-plus} & same as \texttt{A} & 30 fixed & \texttt{--min-fixed-fraction 0.40} & GRPO, PPO \\
+\texttt{B-grpo} & 6 GRPO stages & 26 fixed, GRPO only & single algorithm & GRPO, PPO \\
+\texttt{B-ppo} & 6 PPO stages & 26 fixed, PPO only & single algorithm & GRPO, PPO \\
+\texttt{D} & none (random init) & 1 fixed (\texttt{random}) & no distillation & GRPO, PPO \\
+\bottomrule
+\end{tabular}

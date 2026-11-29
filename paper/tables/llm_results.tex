@@ -1,0 +1,13 @@
+\begin{tabular}{lrr}
+\toprule
+ & Qwen3-30B-A3B & Gemma-4-31B \\
+ & (MoE, 3B active) & (dense, FP8) \\
+\midrule
+vs.\ 20 trained agents & 10.5\% & 13.3\% \\
+\quad ratio & 8.5:1 & 6.5:1 \\
+vs.\ \texttt{rule\_based} & 74.0\% & 84.0\% \\
+vs.\ \texttt{random} & 50.0\% & 66.0\% \\
+fallback rate & 0.0\% & 0.0\% \\
+games & 4,400 & 4,400 \\
+\bottomrule
+\end{tabular}

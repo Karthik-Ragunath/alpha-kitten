@@ -1,0 +1,30 @@
+environment:
+  num_players: 2
+  max_turns: 500
+  nope_max_depth: 64
+  seed: 42
+
+training:
+  total_episodes: 100000
+  eval_interval: 1000
+  eval_games: 100
+  checkpoint_interval: 5000
+  log_dir: "runs/"
+  log_file_dir: "logs/"
+  checkpoint_dir: "checkpoints/"
+
+agent:
+  type: ppo
+  observation_dim: 512
+  num_actions: 186
+  hidden_dim: 256
+  learning_rate: 3.0e-4
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_eps: 0.2
+  entropy_coeff: 0.01
+  value_coeff: 0.5
+  ppo_epochs: 4
+  batch_size: 64
+  max_grad_norm: 0.5
+  device: cuda
